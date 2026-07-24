@@ -48,7 +48,7 @@ export default function App() {
   };
 
   return (
-    <div className="bg-slate-50 text-slate-800 dark:bg-qa-navy-950 dark:text-slate-350 transition-colors duration-300 min-h-screen relative flex flex-col justify-between">
+    <div className="bg-slate-50 text-slate-800 dark:bg-qa-navy-950 dark:text-slate-300 transition-colors duration-300 min-h-screen relative flex flex-col justify-between">
       <div>
         {/* Navigation bar */}
         <Navbar darkMode={darkMode} toggleTheme={toggleTheme} />
@@ -85,7 +85,7 @@ export default function App() {
             </div>
 
             {/* Right section */}
-            <div className="text-xs font-mono text-slate-500 dark:text-slate-550">
+            <div className="text-xs font-mono text-slate-500 dark:text-slate-400">
               &copy; {new Date().getFullYear()} Mehedi Hasan Shohan. All rights reserved.
             </div>
           </div>

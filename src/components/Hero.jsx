@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, Mail, Phone, Globe, Cloud, CreditCard, Users, Download } from 'lucide-react';
+import { ArrowDown, Mail, Phone, Globe, Cloud, CreditCard, Users, Download, Layers, ShieldCheck } from 'lucide-react';
 import profileImg from '../assets/me.png';
 
 const Linkedin = ({ className }) => (
@@ -23,10 +23,7 @@ const Linkedin = ({ className }) => (
 );
 
 const roles = [
-  'QA / SQA Engineer',
-  'Salesforce QA Specialist',
-  'Zuora Billing Tester',
-  'Agile Practitioner',
+  'Professional SQA Engineer with almost 2 years experience.',
 ];
 
 export default function Hero() {
@@ -36,6 +33,7 @@ export default function Hero() {
 
   useEffect(() => {
     const activeRole = roles[roleIndex];
+    if (!activeRole) return;
     let timer;
 
     if (isDeleting) {
@@ -49,7 +47,9 @@ export default function Hero() {
     }
 
     if (!isDeleting && displayText === activeRole) {
-      timer = setTimeout(() => setIsDeleting(true), 2000);
+      if (roles.length > 1) {
+        timer = setTimeout(() => setIsDeleting(true), 2000);
+      }
     } else if (isDeleting && displayText === '') {
       setIsDeleting(false);
       setRoleIndex((prev) => (prev + 1) % roles.length);
@@ -116,7 +116,7 @@ export default function Hero() {
               </a>
               <a
                 href="#contact"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-qa-navy-900 hover:bg-qa-navy-855 border border-qa-navy-800 text-slate-205 font-semibold hover:border-brand-cyan/30 transition-all duration-200 cursor-pointer text-sm"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-qa-navy-900 hover:bg-qa-navy-855 border border-qa-navy-800 text-slate-200 font-semibold hover:border-brand-cyan/30 transition-all duration-200 cursor-pointer text-sm"
               >
                 Let's Talk
               </a>
@@ -192,41 +192,41 @@ export default function Hero() {
               <Globe className="w-5 h-5" />
             </div>
             <div>
-              <p className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">Experience</p>
-              <h3 className="text-xs sm:text-sm font-semibold text-slate-200">UK & USA Teams</h3>
+              <p className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">Global Collab</p>
+              <h3 className="text-xs sm:text-sm font-semibold text-slate-200">International Collaboration</h3>
             </div>
           </div>
 
-          {/* Badge 2: Salesforce */}
+          {/* Badge 2: End-to-End Tester */}
           <div className="p-4 rounded-xl bg-qa-navy-900/60 backdrop-blur-sm border border-qa-navy-800/80 hover:border-brand-cyan/40 transition-all duration-300 flex items-center gap-3.5 group">
             <div className="w-10 h-10 rounded-lg bg-brand-cyan/10 flex items-center justify-center text-brand-cyan group-hover:scale-105 transition-transform">
+              <Layers className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">Capability</p>
+              <h3 className="text-xs sm:text-sm font-semibold text-slate-200">End to End Tester</h3>
+            </div>
+          </div>
+
+          {/* Badge 3: Quality Philosophy */}
+          <div className="p-4 rounded-xl bg-qa-navy-900/60 backdrop-blur-sm border border-qa-navy-800/80 hover:border-brand-emerald/40 transition-all duration-300 flex items-center gap-3.5 group">
+            <div className="w-10 h-10 rounded-lg bg-brand-emerald/10 flex items-center justify-center text-brand-emerald group-hover:scale-105 transition-transform">
+              <ShieldCheck className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-[11px] uppercase tracking-wider text-[var(--color-slate-500)] font-bold">Philosophy</p>
+              <h3 className="text-xs sm:text-sm font-semibold text-slate-200">Focused on Quality (Not Just Bugs)</h3>
+            </div>
+          </div>
+
+          {/* Badge 4: Platforms */}
+          <div className="p-4 rounded-xl bg-qa-navy-900/60 backdrop-blur-sm border border-qa-navy-800/80 hover:border-brand-emerald/40 transition-all duration-300 flex items-center gap-3.5 group">
+            <div className="w-10 h-10 rounded-lg bg-brand-emerald/10 flex items-center justify-center text-brand-emerald group-hover:scale-105 transition-transform">
               <Cloud className="w-5 h-5" />
             </div>
             <div>
-              <p className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">Platform</p>
-              <h3 className="text-xs sm:text-sm font-semibold text-slate-200">Salesforce QA</h3>
-            </div>
-          </div>
-
-          {/* Badge 3: Zuora */}
-          <div className="p-4 rounded-xl bg-qa-navy-900/60 backdrop-blur-sm border border-qa-navy-800/80 hover:border-brand-emerald/40 transition-all duration-300 flex items-center gap-3.5 group">
-            <div className="w-10 h-10 rounded-lg bg-brand-emerald/10 flex items-center justify-center text-brand-emerald group-hover:scale-105 transition-transform">
-              <CreditCard className="w-5 h-5" />
-            </div>
-            <div>
-              <p className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">Billing</p>
-              <h3 className="text-xs sm:text-sm font-semibold text-slate-200">Zuora Ecosystem</h3>
-            </div>
-          </div>
-
-          {/* Badge 4: Agile */}
-          <div className="p-4 rounded-xl bg-qa-navy-900/60 backdrop-blur-sm border border-qa-navy-800/80 hover:border-brand-emerald/40 transition-all duration-300 flex items-center gap-3.5 group">
-            <div className="w-10 h-10 rounded-lg bg-brand-emerald/10 flex items-center justify-center text-brand-emerald group-hover:scale-105 transition-transform">
-              <Users className="w-5 h-5" />
-            </div>
-            <div>
-              <p className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">Process</p>
-              <h3 className="text-xs sm:text-sm font-semibold text-slate-200">Sprint Planning</h3>
+              <p className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">Ecosystems</p>
+              <h3 className="text-xs sm:text-sm font-semibold text-slate-200">Salesforce & Zuora QA</h3>
             </div>
           </div>
         </motion.div>

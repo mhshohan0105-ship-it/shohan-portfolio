@@ -65,7 +65,7 @@ export default function Education() {
                     </div>
                   </div>
 
-                  <h3 className="font-display font-bold text-xl text-slate-150 mb-2 leading-snug">
+                  <h3 className="font-display font-bold text-xl text-slate-100 mb-2 leading-snug">
                     {edu.degree}
                   </h3>
                   <p className="font-mono text-sm text-brand-emerald font-semibold mb-4">
@@ -97,7 +97,7 @@ export default function Education() {
                   </div>
 
                   {/* Date Flag */}
-                  <div className="flex items-center gap-1.5 text-xs text-slate-450 font-mono">
+                  <div className="flex items-center gap-1.5 text-xs text-slate-400 font-mono">
                     <Calendar className="w-3.5 h-3.5 text-brand-cyan" />
                     <span>{edu.year}</span>
                   </div>

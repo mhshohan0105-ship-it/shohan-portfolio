@@ -73,7 +73,7 @@ export default function Skills() {
             Skills & Toolkit
             <span className="text-brand-cyan font-mono">/&gt;</span>
           </h2>
-          <p className="text-slate-450 text-sm mt-3 font-mono">
+          <p className="text-slate-400 text-sm mt-3 font-mono">
             Structured categorization of platforms, testing frameworks, and languages
           </p>
           <div className="w-24 h-1 bg-gradient-to-r from-brand-cyan to-brand-emerald mx-auto mt-4 rounded-full" />
@@ -125,7 +125,7 @@ export default function Skills() {
                     case 'Advanced':
                       return 'bg-brand-cyan/10 text-brand-cyan border-brand-cyan/20';
                     default:
-                      return 'bg-slate-500/10 text-slate-450 border-slate-500/20';
+                      return 'bg-slate-500/10 text-slate-400 border-slate-500/20';
                   }
                 };
 
@@ -146,7 +146,7 @@ export default function Skills() {
                       </div>
                       
                       {/* Description */}
-                      <p className="text-sm text-slate-450 leading-relaxed mb-4">
+                      <p className="text-sm text-slate-400 leading-relaxed mb-4">
                         {skill.desc}
                       </p>
                     </div>

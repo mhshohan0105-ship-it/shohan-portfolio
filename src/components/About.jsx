@@ -7,7 +7,7 @@ const highlights = [
     icon: <Globe className="w-6 h-6 text-brand-cyan" />,
     title: 'International Collaboration',
     description:
-      'Actively working with international software development teams based in the UK and USA across 3 different high-impact projects.',
+      'Actively working with international software development teams based in the UK and USA across 6 different high-impact projects.',
   },
   {
     icon: <Landmark className="w-6 h-6 text-brand-cyan" />,
@@ -24,7 +24,7 @@ const highlights = [
 ];
 
 const metrics = [
-  { value: '3+', label: 'Global Projects' },
+  { value: '6+', label: 'Global Projects' },
   { value: 'UK & USA', label: 'Collaboration Hubs' },
   { value: 'Enterprise', label: 'Salesforce & Zuora' },
   { value: 'SDLC', label: 'Agile Practitioner' },
@@ -54,7 +54,7 @@ export default function About() {
             transition={{ duration: 0.6 }}
             className="lg:col-span-7 space-y-6"
           >
-            <h3 className="font-display font-semibold text-2xl text-slate-205">
+            <h3 className="font-display font-semibold text-2xl text-slate-200">
               Ensuring Top-Tier Quality From A{' '}
               <span className="bg-gradient-to-r from-brand-cyan to-brand-emerald bg-clip-text text-transparent">
                 User Perspective
@@ -62,7 +62,7 @@ export default function About() {
             </h3>
             
             <p className="text-slate-400 leading-relaxed text-base sm:text-lg">
-              "Quality-focused and Motivated QA Engineer with global experience collaborating with UK and USA software teams across 3+ major projects. Experienced in domain testing using Salesforce and Zuora, and active participant in Agile methodologies including Sprint Planning and Retrospectives. Dedicated to ensuring top-tier product quality from a user perspective through structured testing and continuous improvement."
+              "Quality-focused and Motivated QA Engineer with global experience collaborating with UK and USA software teams across 6+ major projects. Experienced in domain testing using Salesforce and Zuora, and active participant in Agile methodologies including Sprint Planning and Retrospectives. Dedicated to ensuring top-tier product quality from a user perspective through structured testing and continuous improvement."
             </p>
 
             {/* Metrics grid */}

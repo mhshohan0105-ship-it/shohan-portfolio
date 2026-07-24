@@ -64,7 +64,7 @@ export default function References() {
                   {ref.name.split(' ').slice(-2).map(n => n[0]).join('') || 'REF'}
                 </div>
                 <div>
-                  <h3 className="font-display font-bold text-xl text-slate-150">{ref.name}</h3>
+                  <h3 className="font-display font-bold text-xl text-slate-100">{ref.name}</h3>
                   <p className="text-xs text-brand-cyan font-mono">{ref.designation}</p>
                 </div>
               </div>

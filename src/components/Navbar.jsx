@@ -68,7 +68,7 @@ export default function Navbar({ darkMode, toggleTheme }) {
             {/* Theme Toggle */}
             <button
               onClick={toggleTheme}
-              className="p-2 rounded-lg bg-qa-navy-900 border border-qa-navy-800/80 hover:border-brand-cyan/60 text-slate-350 hover:text-brand-cyan transition-all duration-200 cursor-pointer shadow-inner dark:bg-qa-navy-950 dark:border-qa-navy-800"
+              className="p-2 rounded-lg bg-qa-navy-900 border border-qa-navy-800/80 hover:border-brand-cyan/60 text-slate-300 hover:text-brand-cyan transition-all duration-200 cursor-pointer shadow-inner dark:bg-qa-navy-950 dark:border-qa-navy-800"
               aria-label="Toggle Theme"
             >
               {darkMode ? (
@@ -96,7 +96,7 @@ export default function Navbar({ darkMode, toggleTheme }) {
 
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 rounded-lg text-slate-450 hover:text-brand-cyan focus:outline-none cursor-pointer"
+              className="p-2 rounded-lg text-slate-400 hover:text-brand-cyan focus:outline-none cursor-pointer"
             >
               {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>

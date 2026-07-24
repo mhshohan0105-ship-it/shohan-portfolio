@@ -94,7 +94,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="text-xs font-mono uppercase text-slate-500 font-bold mb-0.5">SMTP Endpoint</h4>
-                    <a href="mailto:medihasanshohan07@gmail.com" className="text-sm font-semibold text-slate-350 hover:text-brand-cyan transition-colors">
+                    <a href="mailto:medihasanshohan07@gmail.com" className="text-sm font-semibold text-slate-300 hover:text-brand-cyan transition-colors">
                       medihasanshohan07@gmail.com
                     </a>
                   </div>
@@ -107,7 +107,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="text-xs font-mono uppercase text-slate-500 font-bold mb-0.5">Cell Gateway</h4>
-                    <a href="tel:+8801786666393" className="text-sm font-semibold text-slate-350 hover:text-brand-cyan transition-colors">
+                    <a href="tel:+8801786666393" className="text-sm font-semibold text-slate-300 hover:text-brand-cyan transition-colors">
                       +8801786666393
                     </a>
                   </div>
@@ -120,7 +120,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="text-xs font-mono uppercase text-slate-500 font-bold mb-0.5">Professional Network</h4>
-                    <a href="https://www.linkedin.com/in/mehedi-hasan-shohan" target="_blank" rel="noreferrer" className="text-sm font-semibold text-slate-350 hover:text-brand-cyan transition-colors">
+                    <a href="https://www.linkedin.com/in/mehedi-hasan-shohan" target="_blank" rel="noreferrer" className="text-sm font-semibold text-slate-300 hover:text-brand-cyan transition-colors">
                       Mehedi Hasan Shohan
                     </a>
                   </div>
@@ -133,7 +133,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="text-xs font-mono uppercase text-slate-500 font-bold mb-0.5">Geographic Location</h4>
-                    <p className="text-sm font-semibold text-slate-350">
+                    <p className="text-sm font-semibold text-slate-300">
                       Shyamoli, Dhaka, Bangladesh
                     </p>
                   </div>
@@ -192,7 +192,7 @@ export default function Contact() {
                         value={formData.name}
                         onChange={handleInputChange}
                         placeholder="e.g. John Doe"
-                        className="w-full bg-qa-navy-950 border border-qa-navy-800 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-650 focus:outline-none focus:border-brand-cyan/60 transition-colors"
+                        className="w-full bg-qa-navy-950 border border-qa-navy-800 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-cyan/60 transition-colors"
                         required
                       />
                     </div>
@@ -206,7 +206,7 @@ export default function Contact() {
                         value={formData.email}
                         onChange={handleInputChange}
                         placeholder="e.g. client@domain.com"
-                        className="w-full bg-qa-navy-950 border border-qa-navy-800 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-650 focus:outline-none focus:border-brand-cyan/60 transition-colors"
+                        className="w-full bg-qa-navy-950 border border-qa-navy-800 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-cyan/60 transition-colors"
                         required
                       />
                     </div>
@@ -222,7 +222,7 @@ export default function Contact() {
                       value={formData.subject}
                       onChange={handleInputChange}
                       placeholder="e.g. Project Consultation / QA Collaboration"
-                      className="w-full bg-qa-navy-950 border border-qa-navy-800 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-650 focus:outline-none focus:border-brand-cyan/60 transition-colors"
+                      className="w-full bg-qa-navy-950 border border-qa-navy-800 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-cyan/60 transition-colors"
                     />
                   </div>
 
@@ -236,7 +236,7 @@ export default function Contact() {
                       value={formData.message}
                       onChange={handleInputChange}
                       placeholder="Describe your requirements or ticket details..."
-                      className="w-full bg-qa-navy-950 border border-qa-navy-800 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-650 focus:outline-none focus:border-brand-cyan/60 transition-colors resize-none"
+                      className="w-full bg-qa-navy-950 border border-qa-navy-800 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-cyan/60 transition-colors resize-none"
                       required
                     ></textarea>
                   </div>
@@ -283,7 +283,7 @@ export default function Contact() {
 
                   <button
                     onClick={() => setSuccess(false)}
-                    className="px-6 py-2.5 rounded-xl bg-qa-navy-950 hover:bg-qa-navy-800 border border-qa-navy-800 text-slate-450 hover:text-slate-200 transition-colors cursor-pointer text-xs font-mono font-semibold"
+                    className="px-6 py-2.5 rounded-xl bg-qa-navy-950 hover:bg-qa-navy-800 border border-qa-navy-800 text-slate-400 hover:text-slate-200 transition-colors cursor-pointer text-xs font-mono font-semibold"
                   >
                     &lt; Log Another Ticket &gt;
                   </button>
