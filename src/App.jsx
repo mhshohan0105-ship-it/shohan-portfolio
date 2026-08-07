@@ -10,12 +10,11 @@ import Contact from './components/Contact';
 import { ArrowUp, Heart, Terminal } from 'lucide-react';
 
 export default function App() {
-  const [darkMode, setDarkMode] = useState(() => {
-    const saved = localStorage.getItem('theme');
-    return saved ? saved === 'dark' : true; // Default to dark mode
-  });
-
   const [showScrollTop, setShowScrollTop] = useState(false);
+
+  useEffect(() => {
+    document.documentElement.classList.add('dark');
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -29,20 +28,6 @@ export default function App() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  useEffect(() => {
-    if (darkMode) {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('theme', 'dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('theme', 'light');
-    }
-  }, [darkMode]);
-
-  const toggleTheme = () => {
-    setDarkMode((prev) => !prev);
-  };
-
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -51,7 +36,7 @@ export default function App() {
     <div className="bg-slate-50 text-slate-800 dark:bg-qa-navy-950 dark:text-slate-300 transition-colors duration-300 min-h-screen relative flex flex-col justify-between">
       <div>
         {/* Navigation bar */}
-        <Navbar darkMode={darkMode} toggleTheme={toggleTheme} />
+        <Navbar />
 
         {/* Portfolio Content Blocks */}
         <main>

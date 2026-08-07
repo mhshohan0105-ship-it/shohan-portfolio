@@ -132,7 +132,7 @@ export default function Hero() {
                 <Mail className="w-5 h-5" />
               </a>
               <a
-                href="https://www.linkedin.com/in/mehedi-hasan-shohan"
+                href="https://www.linkedin.com/in/mehedi-hasan-shohan-720102395"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-brand-cyan transition-colors"

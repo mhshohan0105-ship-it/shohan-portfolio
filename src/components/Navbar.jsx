@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Sun, Moon, Menu, X, Code } from 'lucide-react';
+import { Menu, X, Code } from 'lucide-react';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
@@ -12,7 +12,7 @@ const navLinks = [
   { name: 'Contact', href: '#contact' },
 ];
 
-export default function Navbar({ darkMode, toggleTheme }) {
+export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -65,35 +65,11 @@ export default function Navbar({ darkMode, toggleTheme }) {
               </a>
             ))}
 
-            {/* Theme Toggle */}
-            <button
-              onClick={toggleTheme}
-              className="p-2 rounded-lg bg-qa-navy-900 border border-qa-navy-800/80 hover:border-brand-cyan/60 text-slate-300 hover:text-brand-cyan transition-all duration-200 cursor-pointer shadow-inner dark:bg-qa-navy-950 dark:border-qa-navy-800"
-              aria-label="Toggle Theme"
-            >
-              {darkMode ? (
-                <Sun className="w-5 h-5 text-yellow-400" />
-              ) : (
-                <Moon className="w-5 h-5 text-brand-cyan" />
-              )}
-            </button>
+
           </div>
 
           {/* Mobile menu button */}
           <div className="flex md:hidden items-center space-x-4">
-            {/* Theme toggle for mobile */}
-            <button
-              onClick={toggleTheme}
-              className="p-2 rounded-lg bg-qa-navy-900 border border-qa-navy-800/80 text-slate-300 hover:text-brand-cyan transition-all duration-200 cursor-pointer dark:bg-qa-navy-950"
-              aria-label="Toggle Theme"
-            >
-              {darkMode ? (
-                <Sun className="w-5 h-5 text-yellow-400" />
-              ) : (
-                <Moon className="w-5 h-5 text-brand-cyan" />
-              )}
-            </button>
-
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="p-2 rounded-lg text-slate-400 hover:text-brand-cyan focus:outline-none cursor-pointer"

@@ -120,7 +120,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="text-xs font-mono uppercase text-slate-500 font-bold mb-0.5">Professional Network</h4>
-                    <a href="https://www.linkedin.com/in/mehedi-hasan-shohan" target="_blank" rel="noreferrer" className="text-sm font-semibold text-slate-300 hover:text-brand-cyan transition-colors">
+                    <a href="https://www.linkedin.com/in/mehedi-hasan-shohan-720102395" target="_blank" rel="noreferrer" className="text-sm font-semibold text-slate-300 hover:text-brand-cyan transition-colors">
                       Mehedi Hasan Shohan
                     </a>
                   </div>
